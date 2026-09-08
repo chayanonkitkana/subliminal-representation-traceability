@@ -40,4 +40,4 @@ A typical order is:
 2. Run the corresponding tracing notebook to compute CKA matrices and teacher-attribution results.
 3. Run `post_hoc_decoder_recon.ipynb` to generate reconstruction visualizations if desired.
 
-The current version of notebooks support MNIST and Fashion-MNIST. The notebooks automatically download MNIST or Fashion-MNIST through `torchvision`.
+The current version of notebooks supports MNIST and Fashion-MNIST. The notebooks automatically download MNIST or Fashion-MNIST through `torchvision`.
