@@ -1,6 +1,10 @@
 # Subliminal Representation Transfer Experiments
 
-This repository contains the experiment notebooks used in our study of subliminal representation transfer and teacher tracing in autoencoders.
+This repository contains the experiment notebooks used in our study of subliminal representation transfer and teacher tracing in autoencoders: 
+
+**Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders**
+
+arXiv: https://arxiv.org/abs/2612.23168
 
 ## Notebooks
 
